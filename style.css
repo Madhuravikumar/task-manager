@@ -1,0 +1,31 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  padding: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+li {
+  margin: 10px;
+  padding: 10px;
+  background: #f2f2f2;
+  border-radius: 5px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  input, button {
+    width: 100%;
+  }
+}
